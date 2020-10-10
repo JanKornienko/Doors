@@ -6,12 +6,17 @@
 		<link rel="shortcut icon" href="Photos/logo.jpg" type="image/x-icon">
 		<title>Doors</title>
 		<!-- Styles -->
-		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="stylesheets/style.css">
 	</head>
 	<body>
 		<div id="app">
+			<header class="header">
+				<div id="corLogoDiv">
+					<img id="corLogo" class="showOnScroll" src="images/logo.jpg" alt="Header Doors Logo">
+				</div>
+			</header>
 			<div id="logoDiv">
-				<img id="mainLogo" src="Photos/logofull.jpg" alt="Doors Logo">
+				<img id="mainLogo" src="images/logofull.jpg" alt="Doors Logo">
 			</div>
 			<div id="aboutUs">
 				<h2>About Us</h2>
@@ -19,8 +24,10 @@
 			</div>
 		</div>
 		<!-- Scripts -->
-		<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
 		<!-- Odkaz na Vue.js je potřeba změnit na production version, aktuálně verze pro vývojáře.-->
-		<script src="vue.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+
+		<script src="javascript/vue.js"></script>
+		<script src="javascript/scroll.js"></script>
 	</body>
 </html>

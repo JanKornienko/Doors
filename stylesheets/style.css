@@ -6,17 +6,36 @@ body {
 	border: 2px solid red;
 }
 
+.header{
+	height: 4em;
+
+	border: 2px solid orange;
+}
+
+#corLogoDiv {
+	width: fit-content;
+	height: 100%;
+
+	border: 2px solid brown;
+}
+
+#corLogo{
+	height: 100%;
+}
+
 /* Logo */
 #logoDiv {
 	text-align: center;
 	width: 80%;
 	margin: 0 auto;
+
 	border: 2px solid plum;
 }
 
 #mainLogo {
 	width: 100%;
 	margin-top: 8%;
+
 	border: 2px solid green;
 }
 
@@ -25,6 +44,7 @@ body {
 	width: 80%;
 	margin: 0 auto;
 	margin-top: 100%;
+
 	border: 2px solid blue;
 }
 
