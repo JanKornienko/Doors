@@ -1,0 +1,59 @@
+body {
+	font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+}
+
+#app {
+	border: 2px solid red;
+}
+
+.header{
+	height: 4em;
+
+	border: 2px solid orange;
+}
+
+#corLogoDiv {
+	width: fit-content;
+	height: 100%;
+
+	border: 2px solid brown;
+}
+
+#corLogo{
+	height: 100%;
+}
+
+/* Logo */
+#logoDiv {
+	text-align: center;
+	width: 80%;
+	margin: 0 auto;
+
+	border: 2px solid plum;
+}
+
+#mainLogo {
+	width: 100%;
+	margin-top: 8%;
+
+	border: 2px solid green;
+}
+
+/* About Us */
+#aboutUs {
+	width: 80%;
+	margin: 0 auto;
+	margin-top: 100%;
+
+	border: 2px solid blue;
+}
+
+h2 {
+	font-weight: bold;
+	font-size: 2em;
+}
+
+p {
+	font-size: 1.1em;
+	text-align: justify;
+}
