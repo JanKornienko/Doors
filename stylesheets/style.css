@@ -5,18 +5,34 @@
 
 body {
 	font-family: "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+
 }
 
-#mainLogo {
-	width: 100%;
-}
-
-.hero {
+.mainArea {
 	font-family: "Helvetica";
 	top: 50%;
 	left: 50%;
 	position: absolute;
 	transform: translate(-50%, -50%);
-	color: red;
+	color: black;
 	text-align: center;
+}
+
+#mainLogo {
+	width: 100%;
+	margin-bottom: 5%;
+}
+
+h1 {
+	font-size: 400%;
+	margin-top: 5%;
+	margin-bottom: 5%;
+}
+
+a {
+	text-decoration: none;
+	cursor: pointer;
+	color: black;
+	font-size: 400%;
+	margin: 2%;
 }
