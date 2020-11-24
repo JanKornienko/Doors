@@ -2,24 +2,24 @@ var scroll = window.requestAnimationFrame || function(callback) {window.setTimeo
 var elements = document.querySelectorAll('.showOnScroll');
 
 function loop() {
-    elements.forEach(function (element) {
-        if (elementInViewport(element)) {
-            element.classList.add('is-visible');
-        } else {
-            element.classList.remove('is-visible');
-        }
-    });
-    scroll(loop);
+	elements.forEach(function (element) {
+		if (elementInViewport(element)) {
+			element.classList.add('is-visible');
+		} else {
+			element.classList.remove('is-visible');
+		}
+	});
+	scroll(loop);
 }
 
 loop();
 
 function elementInViewport(el) {
-    if (typeof jQuery === "function" && el instanceof jQuery){
-        el = el [0];
-    }
-    var rect = el.getBoundingClientRect();
-    return(
-        (rect.top <= 0 && rect.bottom >= 0) || (rect.bottom >= (window.innerHeight || document.documentElement.clientHeight) && rect.top <= (window.innerHeight || documentElement.clientHeight)) || (rect.top >= 0 && rect.bottom <= (window.innerHeight || document.documentElement.clientHeight))
-    );
+	if (typeof jQuery === "function" && el instanceof jQuery){
+		el = el [0];
+	}
+	var rect = el.getBoundingClientRect();
+	return(
+		(rect.top <= 0 && rect.bottom >= 0) || (rect.bottom >= (window.innerHeight || document.documentElement.clientHeight) && rect.top <= (window.innerHeight || documentElement.clientHeight)) || (rect.top >= 0 && rect.bottom <= (window.innerHeight || document.documentElement.clientHeight))
+	);
 }
