@@ -1,4 +1,18 @@
 body {
-    border: red 1px solid;
-    width: 80%;
+	margin: 0;
+}
+
+img {
+	max-width: 100%;
+}
+
+.container {
+	border: red solid;
+	width: 90%;
+	max-width: 1344px;
+	margin: 0 auto;
+}
+
+.columns {
+	display: flex;
 }
