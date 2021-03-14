@@ -8,6 +8,8 @@
     <!-- Favicon -->
     <link rel="icon" href="./icons/logo/jpg/logo.jpg" type="image/x-icon">
     <!-- Links -->
+	<link rel="preconnect" href="https://fonts.gstatic.com">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet"> 
     <link rel="stylesheet" href="./stylesheets/style.css">
 </head>
 <body>
@@ -15,71 +17,74 @@
 		<!-- Header -->
 		<header>
 			<div class="nav-logo">
-				<a href="index.html"><img src="./icons/logo/svg/logofull.svg" alt="Header Logo"></a>
+				<a href="index.html">
+					<h2>Doors</h2>
+					<img src="./icons/logo/svg/logo.svg" alt="Header Logo">
+				</a>
 			</div>
 			<nav>
-				<ul>
-					<li><a href="#">About</a></li>
-					<li><a href="#">Contact</a></li>
-					<li><a href="./index.html#download">Download</a></li>
+				<ul class="nav-list">
+					<li class="nav-item"><a class="nav-link" href="#">About</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+					<li class="nav-item"><a class="nav-link" href="./index.html#download">Download</a></li>
 				</ul>
 			</nav>
 		</header>
 		<!-- Hero Section -->
 		<div class="columns">
-			<div class="col">
-				<img src="./images/app/hero_0.png" alt="Hero Picture">
+			<div class="col col-1">
+				<img class="hero-img" src="./images/app/hero_0.png" alt="Hero Picture">
 			</div>
-			<div class="col">
+			<div class="col col-2">
 				<h1>Knock, knock! Who's there?</h1>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, velit! Pariatur accusamus culpa repudiandae qui maxime, laudantium aliquam delectus tempora similique! Ipsam, cumque. Doloremque, ad maiores. Doloribus doloremque iure quidem! </p>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, velit! Pariatur accusamus culpa repudiandae qui maxime, laudantium aliquam delectus tempora similique! Ipsam, cumque. Doloremque, ad maiores. Doloribus doloremque iure quidem! Molestias maiores cumque ratione voluptatem magni commodi quo voluptate. Voluptas molestiae maxime magnam aut ea minima provident. Aut repudiandae eveniet eius enim maiores quis explicabo quos. Placeat hic harum et omnis ex. Vitae sed similique reiciendis velit perferendis eum et. Voluptatem facere culpa est.</p>
 			</div>
 		</div>
 		<!-- Download Section -->
 		<div class="columns" id="download">
-			<div class="col">
-				<div class="btn-app-store">
-					<img src="./icons/download/app-store.svg" alt="App Store">
-					<h6>App Store</h6>
+			<div class="col col-1 col-download">
+				<div class="btn-download">
+					<img class="img-download" src="./icons/download/app-store.svg" alt="App Store">
+					<h2 class="txt-download">App Store</h2>
 				</div>
-				<div class="btn-google-play">
-					<img src="./icons/download/google-play.svg" alt="Google Play">
-					<h6>Google Play</h6>
+				<div class="btn-download">
+					<img class="img-download" src="./icons/download/google-play.svg" alt="Google Play">
+					<h2 class="txt-download">Google Play</h2>
 				</div>
 			</div>
-			<div class="col">
+			<div class="col col-2">
 				<img src="./images/app/download_0.png" alt="Download Picture">
 			</div>
 		</div>
 		<!--Follow Us Section -->
 		<div>
-			<h2>Follow Us</h2>
+			<h1>Follow Us</h1>
 			<div class="social-links">
-				<a href="https://twitter.com/doors_app" target="_blank"><img src="./icons/socials/twitter.svg" alt="Twitter"></a>
-				<a href="https://www.facebook.com/Doors-App-106238384563937" target="_blank"><img src="./icons/socials/facebook.svg" alt="Facebook"></a>
-				<a href="https://www.instagram.com/doors.app" target="_blank"><img src="./icons/socials/instagram.svg" alt="Instagram"></a>
-				<a href="https://www.linkedin.com/company/doorsapp" target="_blank"><img src="./icons/socials/linkedin.svg" alt="LinkedIn"></a>
-				<a href="mailto:dev@doors-app.com" target="_blank"><img src="./icons/socials/envelope.svg" alt="Mail"></a>
+				<a href="https://twitter.com/doors_app" target="_blank"><img class="social-item" src="./icons/socials/twitter.svg" alt="Twitter"></a>
+				<a href="https://www.facebook.com/Doors-App-106238384563937" target="_blank"><img class="social-item" src="./icons/socials/facebook.svg" alt="Facebook"></a>
+				<a href="https://www.instagram.com/doors.app" target="_blank"><img class="social-item" src="./icons/socials/instagram.svg" alt="Instagram"></a>
+				<a href="https://www.linkedin.com/company/doorsapp" target="_blank"><img class="social-item" src="./icons/socials/linkedin.svg" alt="LinkedIn"></a>
+				<a href="mailto:dev@doors-app.com" target="_blank"><img class="social-item" src="./icons/socials/envelope.png" alt="Mail"></a>
 			</div>
 		</div>
 		<!-- Footer -->
 		<footer>
 			<div class="columns">
 				<div class="col">
-					<ul>
-						<li><a href="./index.html">Home</a></li>
-						<li><a href="./index.html#download">Download</a></li>
-						<li><a href="#">About</a></li>
-						<li><a href="#">Contact</a></li>
+					<ul class="footer-list">
+						<li class="footer-item"><a class="footer-link" href="./index.html">Home</a></li>
+						<li class="footer-item"><a class="footer-link" href="./index.html#download">Download</a></li>
+						<li class="footer-item"><a class="footer-link" href="#">About</a></li>
+						<li class="footer-item"><a class="footer-link" href="#">Contact</a></li>
 					</ul>
 				</div>
 				<div class="col">
 					<img src="./icons/logo/svg/logo.svg" alt="Footer Logo">
 				</div>
 				<div class="col">
-					<ul>
-						<li><a href="#">Telephone: 777 777 777</a></li>
-						<li><a href="#">Mail: dev@doors-app.com</a></li>
+					<ul class="footer-list">
+						<li class="footer-item"><a class="footer-link" href="#">Telephone: 777 777 777</a></li>
+						<li class="footer-item"><a class="footer-link" href="#">Mail: dev@doors-app.com</a></li>
 					</ul>
 				</div>
 			</div>

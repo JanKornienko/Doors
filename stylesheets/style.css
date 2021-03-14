@@ -1,13 +1,40 @@
 body {
 	margin: 0;
+	font-family: 'Roboto', sans-serif;
 }
 
 img {
 	max-width: 100%;
 }
 
+/* Header */
+header {
+	background: pink;
+	margin: 0;
+}
+
+.nav-list {
+	border: magenta solid;
+
+	list-style: none;
+	padding: 0;
+	display: flex;
+	justify-content: flex-end;
+}
+
+.nav-item {
+	border: red solid;
+
+	margin: 0 1em;
+}
+
+.nav-link {
+	border: green solid;
+}
+
 .container {
 	border: red solid;
+
 	width: 90%;
 	max-width: 1344px;
 	margin: 0 auto;
@@ -15,4 +42,72 @@ img {
 
 .columns {
 	display: flex;
+	margin: 1em 0;
+}
+
+.col {
+	width: 50%;
+}
+
+.col-1 {
+	background: green;
+}
+
+.col-2 {
+	background: blue;
+}
+
+.hero-img {
+	max-width: 70%;
+}
+
+/*Download*/
+.col-download {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.btn-download {
+	background: pink;
+
+	border: 7px solid #000;
+	box-sizing: border-box;
+	border-radius: 30px;
+	display: flex;
+	align-items: center;
+}
+
+.txt-download {
+	margin: auto;
+}
+
+.img-download {
+	width: 150px;
+}
+
+/* Follow Us */
+.social-links {
+	border: 7px solid #000;
+	box-sizing: border-box;
+	border-radius: 30px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.social-item {
+	width: 150px;
+	margin: 20px 0;
+}
+
+
+
+/* Footer */
+footer {
+	border-top: 5px solid #000;
+}
+
+.footer-list {
+	list-style: none;
 }
