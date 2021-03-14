@@ -13,6 +13,14 @@ header {
 	margin: 0;
 }
 
+.header-logo-link {
+	display: flex;
+}
+
+.nav-img {
+	width: 50px;
+}
+
 .nav-list {
 	border: magenta solid;
 
@@ -101,13 +109,25 @@ header {
 	margin: 20px 0;
 }
 
-
-
 /* Footer */
 footer {
 	border-top: 5px solid #000;
+	margin-top: 100px;
+}
+
+.column-footer {
+	justify-content: space-between;
+	align-items: center;
 }
 
 .footer-list {
 	list-style: none;
+}
+
+.col-footer-text {
+	width: 30%;
+}
+
+.col-footer-logo {
+	width: 10%;
 }
