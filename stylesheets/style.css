@@ -1,6 +1,19 @@
+html {
+	font-family: 'Roboto', sans-serif;
+	font-style: normal;
+	font-size: 36px;
+	font-weight: 500;
+}
+
 body {
 	margin: 0;
-	font-family: 'Roboto', sans-serif;
+}
+
+h1 {
+	font-weight: bold;
+	font-size: 96px;
+	display: flex;
+	align-items: center;
 }
 
 img {
@@ -34,6 +47,13 @@ header {
 	border: red solid;
 
 	margin: 0 1em;
+}
+
+.download-item {
+	border: 5px #000 solid;
+	border-radius: 50px;
+	box-sizing: border-box;
+	padding: 10px;
 }
 
 .nav-link {
