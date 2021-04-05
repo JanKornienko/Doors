@@ -157,21 +157,39 @@ header {
 footer {
 	border-top: 5px solid #000;
 	margin-top: 100px;
+	margin-bottom: 20px;
+	font-weight: 300;
 }
 
 .column-footer {
 	justify-content: space-between;
-	align-items: center;
+	align-items: flex-start;
 }
 
 .footer-list {
+	margin: 0;
 	list-style: none;
 }
 
-.col-footer-text {
-	width: 30%;
+.footer-item {
+	margin-top: 15px;
+}
+
+.col-footer-links {
+	width: 40%;
 }
 
 .col-footer-logo {
-	width: 10%;
+	width: 20%;
+	align-self: flex-end;
+	display: flex;
+	justify-content: center;
+}
+
+.footer-logo {
+	width: 100px;
+}
+
+.footer-span {
+	font-weight: bold;
 }
