@@ -109,6 +109,10 @@ header {
 	background: blue;
 }
 
+.col-3 {
+	background: orange;
+}
+
 .hero-img {
 	max-width: 70%;
 }
