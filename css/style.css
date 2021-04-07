@@ -202,3 +202,7 @@ footer {
 	height: 400px;
 	width: 100%;
 }
+
+.about-img {
+	border-radius: 30px;
+}
