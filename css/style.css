@@ -198,11 +198,29 @@ footer {
 	font-weight: bold;
 }
 
-#map {
-	height: 400px;
-	width: 100%;
-}
-
 .about-img {
 	border-radius: 30px;
+}
+
+.map {
+	justify-content: center;
+	align-items: center;
+	border:	0;
+}
+
+.mail-decoration {
+	color: #000;
+	text-decoration: none;
+}
+
+.contact-list {
+	font-weight: 300;
+}
+
+.contact-item {
+	list-style: none;
+}
+
+span {
+	font-weight: bold;
 }
