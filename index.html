@@ -8,115 +8,119 @@
 	<!-- Favicon -->
 	<link rel="icon" href="/icons/logo/jpg/logo.jpg" type="image/x-icon">
 	<!-- Links -->
-	<link rel="preconnect" href="https://fonts.gstatic.com">
-	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.2/css/bulma.min.css">
 	<link rel="stylesheet" href="/css/style.css">
 	<script src="/js/navbar.js"></script>
 </head>
 <body>
-	<!-- Header -->
-	<header>
-		<nav class="navbar is-white" role="navigation" aria-label="main navigation">
-			<div class="navbar-brand">
-				<a class="navbar-item" href="/index.html">
-					<img src="/icons/logo/png/logofull.png" alt="Header Logo">
-				</a>
-				<a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBurger">
-					<span aria-hidden="true"></span>
-					<span aria-hidden="true"></span>
-					<span aria-hidden="true"></span>
-				</a>
-			</div>
-			<div id="navbarBurger" class="navbar-menu">
-				<div class="navbar-end">
-					<a class="navbar-item" href="/html/about.html">About</a>
-					<a class="navbar-item" href="/html/contact.html">Contact</a>
-					<a class="navbar-item" href="/index.html#download">Download</a>
+	<div class="container is-max-desktop">
+		<!-- Header -->
+		<header>
+			<nav class="navbar is-white" role="navigation" aria-label="main navigation">
+				<div class="navbar-brand">
+					<a class="navbar-item" href="/index.html">
+						<img src="/icons/logo/png/logofull.png" alt="Header Logo">
+					</a>
+					<a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBurger">
+						<span aria-hidden="true"></span>
+						<span aria-hidden="true"></span>
+						<span aria-hidden="true"></span>
+					</a>
 				</div>
-			</div>
-		</nav>
-	</header>
-	<!-- Hero Section -->
-	<div class="columns">
-		<div class="column">
-			<figure class="image">
-				<img src="/images/app/hero_0.png" alt="Hero Picture">
-			</figure>
-		</div>
-		<div class="column">
-			<h1 class="title is-1">Knock, knock! Who's there?</h1>
-			<p>We have a vision of digital doorbell that by using of simple QR code is going to provide the connection between you and your visitor. With DoorsApp we are offering every function of normal doorbell from simple notification, video calling to family sharing and much more.</p>
-		</div>
-	</div>
-	<!-- Download Section -->
-	<div id="download" class="columns">
-		<div class="column">
-			<div class="columns">
+				<div id="navbarBurger" class="navbar-menu">
+					<div class="navbar-end">
+						<a class="navbar-item" href="/html/about.html">About</a>
+						<a class="navbar-item" href="/html/contact.html">Contact</a>
+						<a class="navbar-item" href="/index.html#download">Download</a>
+					</div>
+				</div>
+			</nav>
+		</header>
+		<!-- Hero Section -->
+		<section class="hero">
+			<div class="hero-body columns">
 				<div class="column">
-					<img src="/icons/download/app-store.svg" alt="App Store">
+					<figure class="image">
+						<img src="/images/app/hero_0.png" alt="Hero Picture">
+					</figure>
 				</div>
 				<div class="column">
-					<h3 class="title is-3">App Store</h3>
+					<h1 class="title is-1">Knock, knock! Who's there?</h1>
+					<p>We have a vision of digital doorbell that by using of simple QR code is going to provide the connection between you and your visitor. With DoorsApp we are offering every function of normal doorbell from simple notification, video calling to family sharing and much more.</p>
 				</div>
 			</div>
-			<div class="columns">
-				<div class="column">
-					<img src="/icons/download/google-play.svg" alt="Google Play">
-				</div>
-				<div class="column">
-					<h3 class="title is-3">Google Play</h3>
-				</div>
-			</div>
-		</div>
-		<div class="column">
-			<figure class="image">
-				<img src="/images/app/download_0.png" alt="Download Picture">
-			</figure>
-		</div>
-	</div>
-	<!-- Follow Us Section -->
-	<h1 class="title is-1">Follow Us</h1>
-	<div class="columns">
-		<div class="column">
-			<a href="https://twitter.com/doors_app" target="_blank"><img src="/icons/socials/twitter.svg" alt="Twitter"></a>
-		</div>
-		<div class="column">
-			<a href="https://www.facebook.com/Doors-App-106238384563937" target="_blank"><img src="/icons/socials/facebook.svg" alt="Facebook"></a>
-		</div>
-		<div class="column">
-			<a href="https://www.instagram.com/doors.app/" target="_blank"><img src="/icons/socials/instagram.svg" alt="Instagram"></a>
-		</div>
-		<div class="column">
-			<a href="https://www.linkedin.com/company/doorsapp" target="_blank"><img src="/icons/socials/linkedin.svg" alt="LinkedIn"></a>
-		</div>
-		<div class="column">
-			<a href="mailto:dev@doors-app.com" target="_blank"><img src="/icons/socials/envelope.png" alt="Mail"></a>
-		</div>
-	</div>
-	<!-- Footer -->
-	<footer class="footer">
-		<div class="columns">
+		</section>
+		<!-- Download Section -->
+		<section id="download" class="section columns">
 			<div class="column">
-				<ul class="menu-list">
-					<li><a href="/index.html#download">Download</a></li>
-					<li><a href="/index.html">Home</a></li>
-					<li><a href="/html/about.html">About</a></li>
-					<li><a href="/html/contact.html">Contact</a></li>
-				</ul>
+				<div class="columns">
+					<div class="column">
+						<img src="/icons/download/app-store.svg" alt="App Store">
+					</div>
+					<div class="column">
+						<h3 class="title is-3">App Store</h3>
+					</div>
+				</div>
+				<div class="columns">
+					<div class="column">
+						<img src="/icons/download/google-play.svg" alt="Google Play">
+					</div>
+					<div class="column">
+						<h3 class="title is-3">Google Play</h3>
+					</div>
+				</div>
 			</div>
 			<div class="column">
 				<figure class="image">
-					<img src="/icons/logo/png/logo.png" alt="Hero Picture">
+					<img src="/images/app/download_0.png" alt="Download Picture">
 				</figure>
 			</div>
-			<div class="column">
-				<ul class="menu-list">
-					<li><a href="/html/contact.html">Telephone: 777 777 777</a></li>
-					<li><a href="/html/contact.html">Mail: dev@doors-app.com</a></li>
-				</ul>
+		</section>
+		<!-- Follow Us Section -->
+		<section class="section">
+			<h1 class="title is-1">Follow Us</h1>
+			<div class="columns">
+				<div class="column">
+					<a href="https://twitter.com/doors_app" target="_blank"><img src="/icons/socials/twitter.svg" alt="Twitter"></a>
+				</div>
+				<div class="column">
+					<a href="https://www.facebook.com/Doors-App-106238384563937" target="_blank"><img src="/icons/socials/facebook.svg" alt="Facebook"></a>
+				</div>
+				<div class="column">
+					<a href="https://www.instagram.com/doors.app/" target="_blank"><img src="/icons/socials/instagram.svg" alt="Instagram"></a>
+				</div>
+				<div class="column">
+					<a href="https://www.linkedin.com/company/doorsapp" target="_blank"><img src="/icons/socials/linkedin.svg" alt="LinkedIn"></a>
+				</div>
+				<div class="column">
+					<a href="mailto:dev@doors-app.com" target="_blank"><img src="/icons/socials/envelope.png" alt="Mail"></a>
+				</div>
 			</div>
-		</div>
-	</footer>
+		</section>
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="columns">
+				<div class="column">
+					<ul class="menu-list">
+						<li><a href="/index.html#download">Download</a></li>
+						<li><a href="/index.html">Home</a></li>
+						<li><a href="/html/about.html">About</a></li>
+						<li><a href="/html/contact.html">Contact</a></li>
+					</ul>
+				</div>
+				<div class="column">
+					<figure class="image">
+						<img src="/icons/logo/png/logo.png" alt="Hero Picture">
+					</figure>
+				</div>
+				<div class="column">
+					<ul class="menu-list">
+						<li><a href="/html/contact.html">Telephone: 777 777 777</a></li>
+						<li><a href="/html/contact.html">Mail: dev@doors-app.com</a></li>
+					</ul>
+				</div>
+			</div>
+		</footer>
+	</div>
 </body>
 </html>
