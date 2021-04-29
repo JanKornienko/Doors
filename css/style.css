@@ -6,3 +6,11 @@
 footer {
 	border-top: 5px solid #000;
 }
+
+.picture {
+	border-radius: 30px;
+}
+
+.btn-text {
+	margin: auto;
+}
