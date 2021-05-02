@@ -14,3 +14,16 @@ footer {
 .btn-text {
 	margin: auto;
 }
+
+.download-box {
+	margin-bottom: 2rem;
+}
+
+.picture-profile {
+	max-width: 20rem;
+	height: auto;
+}
+
+.image {
+	margin-bottom: 1rem;
+}
