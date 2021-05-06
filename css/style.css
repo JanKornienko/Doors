@@ -1,6 +1,7 @@
 .border {
 	border: 5px solid #000;
 	border-radius: 30px;
+	padding: 0;
 }
 
 footer {
@@ -20,10 +21,14 @@ footer {
 }
 
 .picture-profile {
-	max-width: 20rem;
 	height: auto;
 }
 
 .image {
 	margin-bottom: 1rem;
+}
+
+.picture-team {
+	max-width: 40rem;
+	height: auto;
 }
