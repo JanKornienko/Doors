@@ -1,9 +1,38 @@
+/* Horizontal line above footer */
+footer {
+	border-top: 5px solid #000;
+}
+
+/* Border for social box */
 .border {
 	border: 5px solid #000;
 	border-radius: 30px;
 	padding: 0;
 }
 
+/* Border radius for all images */
+.picture {
+	border-radius: 30px;
+}
+
+/* About page - Public Relations picture */
+.picture-pr {
+	max-width: 40rem;
+	height: auto;
+	margin: auto;
+}
+
+/* About page - Management & Development picture */
+.picture-management {
+	margin: auto;
+}
+
+/* Map border */
+.map {
+	border: 0;
+}
+
+/* Mobile customizations */
 @media (max-width: 768px) {
 	.social-box {
 		width: 15rem;
@@ -13,31 +42,4 @@
 	.map {
 		max-width: 100%;
 	}
-}
-
-footer {
-	border-top: 5px solid #000;
-}
-
-.picture {
-	border-radius: 30px;
-}
-
-.btn-text {
-	margin: auto;
-}
-
-.picture-pr {
-	max-width: 40rem;
-	height: auto;
-	margin: auto;
-}
-
-.picture-management {
-	margin: auto;
-}
-
-.map {
-	border: 0;
-
 }
