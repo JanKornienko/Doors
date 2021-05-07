@@ -4,6 +4,17 @@
 	padding: 0;
 }
 
+@media (max-width: 768px) {
+	.social-box {
+		width: 15rem;
+		margin: auto;
+	}
+
+	.map {
+		max-width: 100%;
+	}
+}
+
 footer {
 	border-top: 5px solid #000;
 }
@@ -16,7 +27,17 @@ footer {
 	margin: auto;
 }
 
-.picture-team {
+.picture-pr {
 	max-width: 40rem;
 	height: auto;
+	margin: auto;
+}
+
+.picture-management {
+	margin: auto;
+}
+
+.map {
+	border: 0;
+
 }

@@ -19,7 +19,8 @@
 			<nav class="navbar is-white" role="navigation" aria-label="main navigation">
 				<div class="navbar-brand">
 					<a class="navbar-item" href="/index.html">
-						<img src="/icons/logo/png/logofull.png" alt="Header Logo">
+						<h6 class="is-6 mr-2">Doors</h6>
+						<img src="/icons/logo/png/logo.png" alt="Header Logo">
 					</a>
 					<a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBurger">
 						<span aria-hidden="true"></span>
@@ -27,11 +28,11 @@
 						<span aria-hidden="true"></span>
 					</a>
 				</div>
-				<div id="navbarBurger" class="navbar-menu">
+				<div id="navbarBurger" class="navbar-menu is-">
 					<div class="navbar-end">
-						<a class="navbar-item" href="/html/about.html">About</a>
-						<a class="navbar-item" href="/html/contact.html">Contact</a>
-						<a class="navbar-item" href="/index.html#download">Download</a>
+						<a class="navbar-item has-text-dark" href="/html/about.html">About</a>
+						<a class="navbar-item has-text-dark" href="/html/contact.html">Contact</a>
+						<a class="navbar-item has-text-dark" href="/index.html#download">Download</a>
 					</div>
 				</div>
 			</nav>
@@ -65,51 +66,92 @@
 		<!-- Our Team Section -->
 		<section class="section">
 			<h1 class="title is-1 has-text-centered">Our Team</h1>
-			<div class="mb-6 mt-6">
-				<figure class="image picture-team">
+			<div class="mb-6 mt-6 is-flex is-justify-content-center is-flex-direction-column">
+				<figure class="image picture-management mb-2">
 					<img class="picture" src="/images/team/management.jpg" alt="Management and Development">
 				</figure>
-				<h3 class="title is-3">Management & Development</h3>
+				<h3 class="title is-3 has-text-centered">Management & Development</h3>
 			</div>
-			<div class="mb-6 mt-6">
-				<figure class="image picture-team">
+			<div class="mb-6 mt-6 is-flex is-justify-content-center is-flex-direction-column">
+				<figure class="image picture-pr mb-2">
 					<img class="picture" src="/images/team/pr.jpg" alt="Public Relations">
 				</figure>
-				<h3 class="title is-3">Public Relations</h3>
+				<h3 class="title is-3 has-text-centered">Public Relations</h3>
 			</div>
-			<div class="columns is-flex is-justify-content-center">
+			<!-- Profiles Desktop -->
+			<div class="columns is-hidden-mobile is-flex is-justify-content-center mb-6">
 				<div class="column is-4 has-text-centered">
-					<figure class="image">
+					<figure class="image mb-2">
 						<img class="picture picture-profile" src="/images/team/daniel.jpg" alt="Daniel Purš">
 					</figure>
 					<h2 class="title is-3">Daniel Purš</h2>
 					<h2 class="subtitle is-5">Founder & CEO</h2>
 				</div>
 				<div class="column is-4 has-text-centered">
-					<figure class="image">
+					<figure class="image mb-2">
 						<img class="picture picture-profile" src="/images/team/jakub.jpg" alt="Jakub Všetečka">
 					</figure>
 					<h2 class="title is-3">Jakub Všetečka</h2>
 					<h2 class="subtitle is-5">Founder & CTO</h2>
 				</div>
 			</div>
-			<div class="columns is-flex is-justify-content-center">
+			<div class="columns is-hidden-mobile is-flex is-justify-content-center">
 				<div class="column is-4 has-text-centered">
-					<figure class="image">
+					<figure class="image mb-2">
 						<img class="picture picture-profile" src="/images/team/lukas.jpg" alt="Lukáš Wehrenberg">
 					</figure>
 					<h2 class="title is-3">Lukáš Wehrenberg</h2>
 					<h2 class="subtitle is-5">Content Creator</h2>
 				</div>
 				<div class="column is-4 has-text-centered">
-					<figure class="image">
+					<figure class="image mb-2">
 						<img class="picture picture-profile" src="/images/team/adrian.jpg" alt="Adrian Simonides">
 					</figure>
 					<h2 class="title is-3">Adrian Simonides</h2>
 					<h2 class="subtitle is-5">Content Creator & PR</h2>
 				</div>
 				<div class="column is-4 has-text-centered">
-					<figure class="image">
+					<figure class="image mb-2">
+						<img class="picture picture-profile" src="/images/team/jan.jpg" alt="Jan Kornienko">
+					</figure>
+					<h2 class="title is-3">Jan Kornienko</h2>
+					<h2 class="subtitle is-5">Web Developer</h2>
+				</div>
+			</div>
+			<!-- Profiles Mobile -->
+			<div class="columns is-hidden-tablet">
+				<div class="column is-4 has-text-centered mb-4">
+					<figure class="image mb-2">
+						<img class="picture picture-profile" src="/images/team/daniel.jpg" alt="Daniel Purš">
+					</figure>
+					<h2 class="title is-3">Daniel Purš</h2>
+					<h2 class="subtitle is-5">Founder & CEO</h2>
+				</div>
+				<div class="column is-4 has-text-centered mb-4">
+					<figure class="image mb-2">
+						<img class="picture picture-profile" src="/images/team/jakub.jpg" alt="Jakub Všetečka">
+					</figure>
+					<h2 class="title is-3">Jakub Všetečka</h2>
+					<h2 class="subtitle is-5">Founder & CTO</h2>
+				</div>
+			</div>
+			<div class="columns is-hidden-tablet">
+				<div class="column is-4 has-text-centered mb-4">
+					<figure class="image mb-2">
+						<img class="picture picture-profile" src="/images/team/lukas.jpg" alt="Lukáš Wehrenberg">
+					</figure>
+					<h2 class="title is-3">Lukáš Wehrenberg</h2>
+					<h2 class="subtitle is-5">Content Creator</h2>
+				</div>
+				<div class="column is-4 has-text-centered mb-4">
+					<figure class="image mb-2">
+						<img class="picture picture-profile" src="/images/team/adrian.jpg" alt="Adrian Simonides">
+					</figure>
+					<h2 class="title is-3">Adrian Simonides</h2>
+					<h2 class="subtitle is-5">Content Creator & PR</h2>
+				</div>
+				<div class="column is-4 has-text-centered">
+					<figure class="image mb-2">
 						<img class="picture picture-profile" src="/images/team/jan.jpg" alt="Jan Kornienko">
 					</figure>
 					<h2 class="title is-3">Jan Kornienko</h2>
