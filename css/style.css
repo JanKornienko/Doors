@@ -1,11 +1,11 @@
 /* Horizontal line above footer */
 footer {
-	border-top: 5px solid #000;
+	border-top: 3px solid #000;
 }
 
 /* Border for social box */
 .border {
-	border: 5px solid #000;
+	border: 3px solid #000;
 	border-radius: 30px;
 	padding: 0;
 }
